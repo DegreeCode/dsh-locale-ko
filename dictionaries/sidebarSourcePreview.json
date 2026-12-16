@@ -1,0 +1,23 @@
+{
+  "editor": "코드",
+  "loading": "문서 렌더링 중…",
+  "copy": "복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다. 다시 시도하세요.",
+  "search": "파일에서 찾기",
+  "find": "찾기",
+  "next": "다음",
+  "previous": "이전",
+  "all": "일치 항목 모두 선택",
+  "matchCase": "대소문자 구분",
+  "regexp": "정규식",
+  "wholeWord": "단어 단위",
+  "close": "검색 닫기",
+  "currentMatch": "현재 일치 항목",
+  "onLine": "해당 줄",
+  "partial": "불러온 내용만 검색합니다",
+  "highlightFailed": "구문 강조를 불러오지 못했습니다.",
+  "selectionLimited": "처음 {count}개 일치 항목만 선택했습니다.",
+  "settings.title": "새 파일 미리보기 사용",
+  "settings.error": "설정을 저장할 수 없습니다. 다시 시도하세요."
+}

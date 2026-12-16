@@ -23,7 +23,7 @@
   "row.ok": "전달됨",
   "row.error": "전달 실패",
   "row.stopped": "중단됨",
-  "row.inspect": "호출 검사",
+  "row.inspect": "검사",
   "changes.title": "파일 {count}개 편집됨",
   "changes.singleTitle": "{name} 편집됨",
   "changes.added": "+{count}",

@@ -92,5 +92,10 @@
   "quotaTitle": "사용 가능한 잔액이 없습니다",
   "quotaDescription": "잔액이 없으면 DeepSeek Harness에서 이 계정으로 새 작업을 시작할 수 없습니다. 충전하시겠습니까? 나중에 설정 → 계정에서 충전할 수도 있습니다.",
   "quotaTopUp": "충전",
-  "bonusNoticeTitle": "보너스가 지급되었습니다"
+  "greetingMorning": "좋은 아침입니다. 호기심을 따라가 볼까요?",
+  "greetingCreateToday": "오늘은 무엇을 만들어 볼까요?",
+  "greetingDeepDive": "깊이 파고들 시간입니다",
+  "greetingWelcomeBack": "다시 만나 반가워요. 새로운 아이디어가 떠오르셨나요?",
+  "greetingEvening": "지능의 한계를 함께 탐구해 봐요",
+  "greetingLateNight": "오늘 밤엔 어떤 생각을 하고 계신가요?"
 }

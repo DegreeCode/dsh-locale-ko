@@ -5,5 +5,7 @@
   "reject": "거부",
   "allow": "허용",
   "allowOnce": "한 번만 허용",
-  "allowAlways": "항상 허용"
+  "rejectCountdown": "거부({seconds}초)",
+  "rememberChoice": "내 선택 기억하기",
+  "rememberChoiceForApp": "이 앱에 대한 선택 기억하기"
 }

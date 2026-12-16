@@ -1,0 +1,14 @@
+{
+  "launcher": "Node.js 검사기 및 호스트 CPU 캡처",
+  "launcherUnread": "Node.js 검사기 및 호스트 CPU 캡처 · 미확인 {count}개",
+  "heading": "기록된 응답 지연",
+  "empty": "기록된 응답 지연 없음",
+  "loading": "캡처 불러오는 중",
+  "failed": "캡처를 불러올 수 없습니다",
+  "refresh": "새로고침",
+  "openPanel": "Node.js 검사기 열기",
+  "capturedAt": "{date} {time}",
+  "date": "{year}-{month}-{day}",
+  "time": "{hour}:{minute}:{second}",
+  "milliseconds": "ms"
+}

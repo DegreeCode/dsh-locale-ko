@@ -22,7 +22,7 @@
   "subagentCapacityInvalid": "1 이상의 정수를 입력하세요.",
   "subagentModelSelectionTitle": "모델 선택",
   "subagentModelSelectionToggle": "에이전트가 서브에이전트의 모델을 선택하도록 허용",
-  "subagentModelSelectionChoose": "사용하면 에이전트가 아래의 허용된 모델 중에서 서브에이전트마다 제공업체, 모델, 추론 강도를 선택할 수 있습니다. 새 세션에만 적용됩니다.",
+  "subagentModelSelectionChoose": "켜면 에이전트가 아래의 허용된 모델 중에서 서브에이전트별로 제공업체, 모델, 추론 강도를 선택할 수 있습니다. 변경 사항은 모든 세션에 즉시 적용됩니다.",
   "subagentModelSelectionAllowed": "에이전트가 선택할 수 있는 모델",
   "subagentModelSelectionLoading": "모델을 불러오는 중…",
   "subagentModelSelectionLoadFailed": "모델을 불러오지 못했습니다.",
@@ -33,5 +33,8 @@
   "subagentModelSelectionEmpty": "현재 모델을 공개한 제공업체가 없습니다.",
   "subagentModelSelectionRequired": "저장하기 전에 모델을 하나 이상 선택하세요.",
   "subagentModelSelectionConflict": "다른 곳에서 설정이 변경되었습니다. 작성 중인 내용을 취소하고 다시 시도하세요.",
-  "subagentModelSelectionOff": "서브에이전트는 설정된 기본값을 사용하거나 상위 에이전트의 모델을 상속합니다. 저장된 모델 선택은 유지됩니다."
+  "subagentModelSelectionOff": "서브에이전트는 설정된 기본값을 사용하거나 상위 에이전트의 모델을 상속합니다. 저장된 모델 선택은 유지됩니다.",
+  "subagentDefaultModel": "기본 서브에이전트 모델",
+  "subagentDefaultModelInherit": "상위 에이전트와 동일",
+  "subagentDefaultModelHint": "에이전트가 모델을 지정하지 않고 서브에이전트를 시작할 때 사용합니다. 위임 도구에 별도로 설정된 모델이 있으면 해당 모델을 유지합니다."
 }

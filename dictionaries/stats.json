@@ -175,5 +175,6 @@
   "steps.all": "단계 {total}개 모두 표시",
   "steps.filter": "{tool}만",
   "steps.clear": "필터 지우기",
-  "steps.matched": "{tool}을 사용한 단계 {count}개"
+  "steps.matched": "{tool}을 사용한 단계 {count}개",
+  "options.toggle": "표시 옵션"
 }

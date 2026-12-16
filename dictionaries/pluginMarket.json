@@ -12,9 +12,9 @@
   "manageSources": "인덱스 소스 관리…",
   "marketMenu": "플러그인 인덱스 전환, 현재 {market}",
   "sourcesTitle": "인덱스 소스",
-  "sourcesDescription": "플러그인 인덱스는 인덱스 파일 하나의 URL로 제공됩니다. 탐색에서는 여기에 나열된 인덱스를 둘러볼 수 있습니다.",
+  "sourcesDescription": "JSON 주소나 Git 저장소에서 플러그인 인덱스를 추가합니다.",
   "sourcesLabel": "추가된 인덱스 소스",
-  "sourceUrl": "인덱스 URL",
+  "sourceUrl": "출처 주소",
   "sourcePlaceholder": "https://example.com/index.json",
   "addSource": "추가",
   "removeSource": "제거",
@@ -85,5 +85,13 @@
   "detailGitUnavailable": "세부 정보가 Git으로 읽어야 하는 저장소에 있는데 Git을 실행하지 못했습니다. Git을 설치한 후 다시 시도하세요.",
   "detailInvalid": "플러그인이 선언한 세부 정보 파일이 올바르지 않습니다.",
   "detailFailed": "세부 정보를 읽지 못했습니다.",
-  "footnotes": "각주"
+  "footnotes": "각주",
+  "sourcePath": "인덱스 파일 경로",
+  "sourceRef": "Git 참조",
+  "sourceDefaultRef": "기본 브랜치",
+  "sourceInvalidGit": "HTTPS 또는 SSH 저장소 주소와 올바른 인덱스 경로 및 Git 참조를 사용하세요.",
+  "sourceRepositoryPlaceholder": "https://github.com/owner/repository",
+  "sourcePathPlaceholder": "index.json",
+  "update": "업데이트",
+  "updateTitle": "{name}을(를) {version} 버전으로 업데이트"
 }

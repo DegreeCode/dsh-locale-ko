@@ -3,5 +3,9 @@
   "toggle": "NodeJS 인스펙터 펼치기/접기",
   "close": "접기",
   "resize": "NodeJS 인스펙터 패널 크기 조절",
-  "frameTitle": "NodeJS 인스펙터"
+  "frameTitle": "NodeJS 인스펙터",
+  "tabsLabel": "개발자 도구 보기",
+  "tabError": "탭을 표시하지 못했습니다.",
+  "panelError": "패널을 표시하지 못했습니다.",
+  "retry": "다시 시도"
 }

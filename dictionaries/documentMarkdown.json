@@ -2,5 +2,7 @@
   "viewer.label": "Markdown",
   "code.copy": "복사",
   "code.copied": "복사됨",
-  "footnotes": "각주"
+  "footnotes": "각주",
+  "summary.title": "컨텍스트 요약",
+  "summary.expired": "더 이상 미리 볼 수 없습니다. 새로고침하면 이전 창의 내용은 유지되지 않습니다."
 }

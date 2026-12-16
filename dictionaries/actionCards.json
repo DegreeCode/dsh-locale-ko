@@ -3,14 +3,11 @@
   "collapseBrief": "접기",
   "dismiss": "나중에",
   "dismissed": "무시됨",
-  "replaced": "교체됨",
   "unavailable": "이 작업을 사용할 수 없습니다. 플러그인 페이지에서 확인하세요.",
   "transport": "결과를 확인하지 못했습니다. 다시 연결하고 카드를 확인한 뒤 다시 시도하세요.",
-  "row.title": "작업 카드",
-  "row.preparing": "카드 준비 중",
-  "row.running": "제안 중",
-  "row.ok": "제안됨",
-  "row.error": "표시되지 않음",
-  "row.stopped": "중단됨",
-  "row.inspect": "호출 확인"
+  "settings.title": "맞춤 추천",
+  "settings.description": "답변 아래에 DSH 사용 목적에 맞는 추천 카드를 표시합니다",
+  "settings.details": "계속 쓸 페이지나 작은 도구가 필요하면 맞춤 페이지를 제안합니다. 만들기를 누르면 백그라운드에서 제작합니다. 앱 사용법을 묻거나 필요한 기능을 이야기하면 해당 기능을 제공하는 내장 플러그인을 추천합니다. 활성화를 누르면 바로 켜집니다.",
+  "settings.detailsLabel": "맞춤 추천 안내",
+  "settings.error": "저장하지 못했습니다. 다시 시도하세요."
 }

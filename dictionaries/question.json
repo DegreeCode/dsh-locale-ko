@@ -29,5 +29,6 @@
   "plan.header": "계획 검토",
   "plan.approve": "승인",
   "plan.decline": "거부",
-  "plan.discuss": "변경 요청"
+  "plan.discuss": "변경 요청",
+  "wait.rejectCountdown": "{seconds}초 후 거부"
 }
